@@ -1,12 +1,12 @@
-﻿# Hi there, I'm CH Udaya Kumar ðŸ‘‹
+# Hi there, I'm CH Udaya Kumar ðŸ‘‹
 
 <div align="center">
   <h3>AI / ML Engineer & Software Development Engineer (SDE)</h3>
   <p>ðŸ“ Bengaluru, Karnataka, India | ðŸŽ“ B.Tech in Computer Science & Engineering (AI & ML) @ GITAM ('26)</p>
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/uday554)
-  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:udayreddy1400@gmail.com)
-  [![GitHub Profile](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/UKR555)
+  <a href="https://linkedin.com/in/uday554"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:udayreddy1400@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/UKR555"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </div>
 
 ---
